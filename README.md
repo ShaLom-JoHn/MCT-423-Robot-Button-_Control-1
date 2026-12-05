@@ -10,7 +10,7 @@ Built and simulated in [Wokwi](https://wokwi.com).
 
 ## Folders
 
-- `Robot  ``Control/` - sketch and `diagram.json` for the Arduino Uno
+- `Robot Control/` - sketch and `diagram.json` for the Arduino Uno
 - `Media/` - Image and video demo of the working setup
 
 ## LEDs (motors)
